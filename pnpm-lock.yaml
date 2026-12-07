@@ -176,50 +176,50 @@ importers:
   .:
     dependencies:
       '@astrojs/node':
-        specifier: 11.1.14
-        version: 11.1.14(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+        specifier: 11.1.15
+        version: 11.1.15(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
       '@astrojs/preact':
         specifier: 6.1.6
-        version: 6.1.6(@babel/core@7.29.7)(preact@11.2.0)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 6.1.6(@babel/core@7.29.7)(preact@11.2.0)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
       '@effect/platform':
         specifier: 0.97.4
-        version: 0.97.4(effect@3.22.5)
+        version: 0.97.4(effect@3.22.6)
       '@effect/platform-node':
         specifier: 0.108.4
-        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
+        version: 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
       '@libsql/client':
         specifier: 0.18.0
         version: 0.18.0
       '@nascencestudio/ipguard':
         specifier: 0.1.1
-        version: 0.1.1(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+        version: 0.1.1(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
       '@nascencestudio/medialibrary':
         specifier: 0.2.3
-        version: 0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+        version: 0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
       '@nascencestudio/tapestry':
         specifier: 0.7.4
-        version: 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+        version: 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
       '@nascencestudio/tapestry-fabric':
         specifier: 0.1.1
-        version: 0.1.1(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+        version: 0.1.1(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
       '@nascencestudio/tapestry-menus':
         specifier: 0.1.2
-        version: 0.1.2(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+        version: 0.1.2(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
       '@nascencestudio/tapestry-seo':
         specifier: 0.2.5
-        version: 0.2.5(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+        version: 0.2.5(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
       '@nascencestudio/webforms':
         specifier: 0.1.1
-        version: 0.1.1(@nascencestudio/ipguard@0.1.1(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+        version: 0.1.1(@nascencestudio/ipguard@0.1.1(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
       '@studiocms/md':
         specifier: 0.5.1
-        version: 0.5.1(patch_hash=da73ec54dbd446d69bf0c1468abb7099bb572b9b48bdf9b4048e20d9f30948f9)(@astrojs/internal-helpers@0.11.0)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+        version: 0.5.1(patch_hash=da73ec54dbd446d69bf0c1468abb7099bb572b9b48bdf9b4048e20d9f30948f9)(@astrojs/internal-helpers@0.11.0)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
       astro:
-        specifier: 7.4.13
-        version: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+        specifier: 7.4.14
+        version: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       effect:
-        specifier: 3.22.5
-        version: 3.22.5
+        specifier: 3.22.6
+        version: 3.22.6
       preact:
         specifier: 11.2.0
         version: 11.2.0(preact-render-to-string@6.8.0)
@@ -228,14 +228,14 @@ importers:
         version: 0.10.5
       studiocms:
         specifier: 0.7.0
-        version: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)
+        version: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)
     devDependencies:
       '@astrojs/check':
         specifier: 0.9.12
         version: 0.9.12(@emnapi/runtime@1.11.3)(prettier@3.9.9)(typescript@6.0.3)
       '@biomejs/biome':
-        specifier: 2.6.8
-        version: 2.6.8
+        specifier: 2.6.10
+        version: 2.6.10
       axe-core:
         specifier: 4.14.1
         version: 4.14.1
@@ -255,34 +255,16 @@ packages:
     peerDependencies:
       typescript: ^5.0.0 || ^6.0.0
 
-  '@astrojs/compiler-binding-android-arm64@0.5.1':
-    resolution: {integrity: sha512-nMb2nMIJtcWLNH+fV75Enmi+jp4tIOYOfsv4XtpgdOWkqc9P4uSSdK5u1xb340AzrXo5V18SxLl/nc3vcqtamQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [android]
-
   '@astrojs/compiler-binding-android-arm64@0.5.3':
     resolution: {integrity: sha512-ThyoCqtrdp6UwmMvScluDll4vvj4kXwUPKHYozLbXJKPH5zrJ8sr5xQJVOk0YvgBrCvGBA/lPVVLyEp1aLuBYg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [android]
 
-  '@astrojs/compiler-binding-darwin-arm64@0.5.1':
-    resolution: {integrity: sha512-5k4+nZ/WRt+dcVow4z7rBuI7iv9A58h/uQ91YJe1PrTivbcCkq3u2Ynx/AZJwII4CsZawBCeGpojkFjutZBhBQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [darwin]
-
   '@astrojs/compiler-binding-darwin-arm64@0.5.3':
     resolution: {integrity: sha512-zMI4ndCVCd0Wsrm8sXVcIk6uviKsgndFLnxqNd6Qx26LINSkb0lQ7SL8gKyGcTu0hJRTBwl7Y1WcpMk37aeaKQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
-    os: [darwin]
-
-  '@astrojs/compiler-binding-darwin-x64@0.5.1':
-    resolution: {integrity: sha512-0Buw+YST9Ff2EqQyhRMQujuFq/dijLw3zXWhsvI0dJ2pGrT38iVoxTEca2eBX/PfhlwkVWSRJEKO5gMqKHyeHg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
     os: [darwin]
 
   '@astrojs/compiler-binding-darwin-x64@0.5.3':
@@ -291,26 +273,12 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@astrojs/compiler-binding-linux-arm64-gnu@0.5.1':
-    resolution: {integrity: sha512-x5LRpyCoMKuu3INr18cn42YhwSOaRpp9b5Ny3eJJ/sWVeejC16Zeshu1JlvlSmEZACLeWxU5JM0RX6T6nI+YyA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
-
   '@astrojs/compiler-binding-linux-arm64-gnu@0.5.3':
     resolution: {integrity: sha512-WCBGgpmUqbuWW3KAsNOKRXDeQIAeQLftZhZ+CNyl3eg4JtkfZRXHav2qItzVg6ODyzmS2e+QkpgsQuwMSInGgA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
-
-  '@astrojs/compiler-binding-linux-arm64-musl@0.5.1':
-    resolution: {integrity: sha512-mL7tQEuDk3rGfaKmrO63nw6WBy1TPVioQGmVyjcAr+C+a/k3SVMYBytNSMqH9mZPT/Swj30JaZ2N842Z1NnOEQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [linux]
-    libc: [musl]
 
   '@astrojs/compiler-binding-linux-arm64-musl@0.5.3':
     resolution: {integrity: sha512-DRcjEOFWcMbaaTsbOEferYozr2zDUf/roDzcF6WxHSSto+rqZ1N87xxj/pjOpz0JtTBlZ3V59nZGONcNiQUSWw==}
@@ -319,26 +287,12 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@astrojs/compiler-binding-linux-x64-gnu@0.5.1':
-    resolution: {integrity: sha512-uLGc9jtxwiDe4cQyhNPQim4ECiB/YzbWlXssfLAv8r374kArfTwBHjwR2+j+XVyF71yCx5mF9YNRclRqdNBgeg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
-
   '@astrojs/compiler-binding-linux-x64-gnu@0.5.3':
     resolution: {integrity: sha512-8rIMmEFtuVe5mMvwBR59uSHZL7CaJ/CPm5Hh3r3Bd5JLoSPkBbl1xk8kwUkNKJ0QSbGEFdWkUnx73JRZq46i2A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
-
-  '@astrojs/compiler-binding-linux-x64-musl@0.5.1':
-    resolution: {integrity: sha512-G0cywinaQUc8v1MrytvYKUX7svTDMmYtOCZfxjwKPbJi59zIqM+Ll0rWgO0GQWLZH3XoPYo19ZwlP3Xt9ep9YA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-    libc: [musl]
 
   '@astrojs/compiler-binding-linux-x64-musl@0.5.3':
     resolution: {integrity: sha512-+sZCsIXq/PQBiemALIr+GbERKQbQ82mHW2ibJUlCDtsjyFA/8Udm8WGZhS7AGjb2P9ekQ4j7Z8dbxb0f3E0oZw==}
@@ -347,32 +301,15 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@astrojs/compiler-binding-wasm32-wasi@0.5.1':
-    resolution: {integrity: sha512-yMhLL8asmLydoAdnEZxAw6eLfNDs3YJl6jqn0pjPt6zrb2U5qIDLnii4/twThpIFODKkQ6YDpBRTOz/vSfZCxw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [wasm32]
-
   '@astrojs/compiler-binding-wasm32-wasi@0.5.3':
     resolution: {integrity: sha512-cEhZ7XAoZYffJdNYb3MDWci1UKhSEjPN+DMaLEB8X1tKlhlYNw9eVWUyNZTe1gb3nr7JJBVXdXDioqE00dyVLQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [wasm32]
 
-  '@astrojs/compiler-binding-win32-arm64-msvc@0.5.1':
-    resolution: {integrity: sha512-aClIG6poFt3Wf/bZykrEAX2nAnKvBHW6RXiKUa69QjBtWH0/FOlOAjnFcxRNlhej2AMWNYFx0o+LGjwMcH8P7Q==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [win32]
-
   '@astrojs/compiler-binding-win32-arm64-msvc@0.5.3':
     resolution: {integrity: sha512-Vcg6+NlU2SOmVGweQEmufu40MHuDuRR80dp9xNLutBWGdJG1HP0XivjGWKGkx/2EK3HN5rwB2NwPgBNDkhKsnQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
-    os: [win32]
-
-  '@astrojs/compiler-binding-win32-x64-msvc@0.5.1':
-    resolution: {integrity: sha512-/E6uBCagY70YpWqssBC+/FuniNSloeQPRgj7l3LDWiqjxIyTLnIgX1sTt18FU7jrigetpSnC9cHAM6b6IxSgPw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
     os: [win32]
 
   '@astrojs/compiler-binding-win32-x64-msvc@0.5.3':
@@ -381,17 +318,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@astrojs/compiler-binding@0.5.1':
-    resolution: {integrity: sha512-oczyolLUl9mNrtuBuNjuvn5thpHrFLXAHAWGTRg0JDHQ8cGVsVeFekOu2uSoQGgainJIi+A3/9m0DyYwz3Nlnw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-
   '@astrojs/compiler-binding@0.5.3':
     resolution: {integrity: sha512-fHG6eWKvnSlV11dUMZSi4AynOGjVbNBgZZc704Hi9DW8WeKtbsS7fJQT3omz1Nba+5mccLQQGAWOQ65cnuNLtg==}
     engines: {node: ^20.19.0 || >=22.12.0}
-
-  '@astrojs/compiler-rs@0.5.1':
-    resolution: {integrity: sha512-1k1acnX7DepIiea9U9/Y+d1hdAFfylu1ZQQkkYgRSwBOBAsXInolyZuh/2tax+83vu/A+hOYP6P3+265RvMTvw==}
-    engines: {node: '>=22.12.0'}
 
   '@astrojs/compiler-rs@0.5.3':
     resolution: {integrity: sha512-rNSAYm5IcRJMpNm+cSMaaPNCmzCXIdiz67kcBwC1qN8eTmO48wEJ6hZdlGq60+0HIHwUlncfaMxti1Fk2uJu7w==}
@@ -402,6 +331,9 @@ packages:
 
   '@astrojs/internal-helpers@0.13.2':
     resolution: {integrity: sha512-SWiNS+OMrhwWYzJENTekHUyUCMKB+tdU6D4v1ZNIU1ZHh2mScQ8WIs0J6AJ8KPXkIrs9+EZU7Rm2CstfThyVnw==}
+
+  '@astrojs/internal-helpers@0.13.3':
+    resolution: {integrity: sha512-xRvsqnqTZB0g9JdU4RChjkwibZes5NXPND8NF+cvdT/duELN4OxstlKUTDobMsMtjkzxbSaaqiOQpXsDgXG88w==}
 
   '@astrojs/language-server@2.17.3':
     resolution: {integrity: sha512-QIAFu1e/4quJMTPdmBOm+ZPXc5NDGZE4/YQjgR3EgjhGLl/tdidaWJDr5WmO2lesVc+BW1qN/xNBURmuePDG2A==}
@@ -418,8 +350,8 @@ packages:
   '@astrojs/markdown-satteri@0.4.10':
     resolution: {integrity: sha512-3h/wheVjZIcP/m295nkiUjOvCsCs6QpvZ3l4BfDU4ghNQcrcFrNVu1+K+I+YT61hH9tuCDQiGdF8QDzfDoG42w==}
 
-  '@astrojs/node@11.1.14':
-    resolution: {integrity: sha512-EUclg9zcqfhZMxa/0UVZxTHFHvali2n6aSFQlqEMYBMePJ8H07llztbDaDIibtlZSY0YwDBoYtLXjVgozFid9A==}
+  '@astrojs/node@11.1.15':
+    resolution: {integrity: sha512-zfl5C5IwgHpj7ErAo4We4KmLKRIPQnl+zP3cok30HrAUfwKA6u1Qoth/+gJrg83kSDHeJIqobO/VmwefICBR/A==}
     peerDependencies:
       astro: ^7.2.1
 
@@ -441,12 +373,15 @@ packages:
   '@astrojs/runtime@0.1.2':
     resolution: {integrity: sha512-qLNoKPjASZmKtkvQNYqax7DHIe5+0TC1PX8n2AkA87Bv+JxiaFZtPepdm0lwcRbL/jLoiRvHXVCliFC1CRFQxA==}
 
+  '@astrojs/runtime@0.1.3':
+    resolution: {integrity: sha512-fbWItJuF8vFFFqTe3Dko7NoEFVm9ixl3w69/Dgp0yZ8TMIsW487/H/RLXEtcD4EEt9C0oNYPRnQoxDHYSpZu0g==}
+
   '@astrojs/telemetry@3.4.2':
     resolution: {integrity: sha512-2JOMRUxJrBSfiVDfeKLv1wBmvSIx1Y6u2YEO8awZ9qSq3u/rNAiUyFdOYi8dHv91kHrmYEQX7pRDw0J4xyj3UA==}
     engines: {node: '>=22.23.4'}
 
-  '@astrojs/vite-plugin-astro@0.1.3':
-    resolution: {integrity: sha512-yj+xGnr3HeHUtIdra/tWizJuisBoxAuWlBTElMlf22FpSxinrTwTl/dqftG0D2BsQTcn4/shgCCUwcnkcZ8buA==}
+  '@astrojs/vite-plugin-astro@0.1.4':
+    resolution: {integrity: sha512-NK02i7b3rfY1PHQupUegdoofU/7FBCkUXC9d7yYr8Q6sWTR632YHZEAGPgTgyUrC3nnrewxClx+yCnF8Vt1t/w==}
     peerDependencies:
       vite: ^8.3.3
 
@@ -556,71 +491,71 @@ packages:
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
 
-  '@biomejs/biome@2.6.8':
-    resolution: {integrity: sha512-kqZUFvX6/aYQOmzfRN5ANcfNS9wLH4aHLWWP/dQKyhRZVoA6rdWszA7DGugFcxPbMiznUyVYyukVl+ExZN4PQA==}
+  '@biomejs/biome@2.6.10':
+    resolution: {integrity: sha512-cpdkEmVimYKUOu9GtaDQs7HEPLknqyfBzlBONfkI05VGR7WkL0kTdQ9Fy/dl7S7Do8KDE3dxO7BJx4teWQRwoQ==}
     engines: {node: '>=14.21.3'}
     hasBin: true
 
-  '@biomejs/cli-android-arm64@2.6.8':
-    resolution: {integrity: sha512-X4JKPLK85kfUTwuuaORFplnBfGjKkp62PsFhhcL7F/Tpltc7pyUofjlkkMnlZZLWsifFl7LNB8ngVrwJg1uo1Q==}
+  '@biomejs/cli-android-arm64@2.6.10':
+    resolution: {integrity: sha512-VSeOiWI6nIKfqUnwTE9PIA5pzzVt/HGeYR+XR/sKZS2IK6Ow8XrHnYr21/G8gv49qKyJMIVGBg7LSQ+haYTLEQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [android]
 
-  '@biomejs/cli-android-x64@2.6.8':
-    resolution: {integrity: sha512-C3Hk485vl+deEj53K08+SYYelPIPkdSZL3qHuD31Xi+qydVa4q2ze+aCYo1k3iJGWtvWtjHaGkDh7S2sX6wk8w==}
+  '@biomejs/cli-android-x64@2.6.10':
+    resolution: {integrity: sha512-2fDzSCkXkD3QdLP3KXVrZd9ZYzCf3RF4c1fJ8enTdBqo8osd4pxEgBOVdema45OXUqd2ETI9xMCAj4/jdv05Pw==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [android]
 
-  '@biomejs/cli-darwin-arm64@2.6.8':
-    resolution: {integrity: sha512-DHyj+JnRHcn4YdvpiqgTFZMYKSPELMCfFpNNlEuu1L8DKTGXhzW7raIwdsbo2Ie9nCljQLAQkVWQk/mwM0ueiA==}
+  '@biomejs/cli-darwin-arm64@2.6.10':
+    resolution: {integrity: sha512-BHQz2DiXPM8V5B+Mj2cp9+Jva1iMXARf3now7eCy78gtKweKWThvoBxGwWnRRaGtChVasZiKbOwKKfsie8tlBA==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [darwin]
 
-  '@biomejs/cli-darwin-x64@2.6.8':
-    resolution: {integrity: sha512-QWWUPjlA0RnkkgYnFLUHZu+RrDc0FdK0A+wEPA+dENQJwsuSHMH89lspnAw2QUWWc9VHyfluGx1Xmp6Y2GZi8Q==}
+  '@biomejs/cli-darwin-x64@2.6.10':
+    resolution: {integrity: sha512-CbTvsWg1vO4d1Kqtik17RuRdkOkgcqfKvPfdfZa0LzSjexNNr4Jxlqu0T82htFhWwfApNKCmM3BzhJBThY+j5Q==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [darwin]
 
-  '@biomejs/cli-linux-arm64-musl@2.6.8':
-    resolution: {integrity: sha512-WB9PhOitX+bRc0G3+GNJGlvbKoWn3JoB9z4E04JQizIC9aPCQyIvwvWG7QZHxw6k20Fi+dHLmZ2fSEmBa9HqiA==}
+  '@biomejs/cli-linux-arm64-musl@2.6.10':
+    resolution: {integrity: sha512-7FQYizRztwR3EKHB5KvT5EsFaql3QRjebOzI7yM896Kt5dVa+bYNqK8wEXWD/sSaQr0p9Acj60w10Dw47OSb/g==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@biomejs/cli-linux-arm64@2.6.8':
-    resolution: {integrity: sha512-0Bjim8lKwnrvXUHoI4k3Tb51BjoiLEwDnovCI8nSzkk6wj3dShiuAjrx6+X0Hjf4ejR1sRZgTQiSDHlpy9vB7w==}
+  '@biomejs/cli-linux-arm64@2.6.10':
+    resolution: {integrity: sha512-mgdDObU9esnB4LHDTeHW5rNY97L0cnSBhgz3aVn3xN452kOUJ8aDfEDVdYxzrEL43ifkPFG8IYXvrJS93z9VlQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@biomejs/cli-linux-x64-musl@2.6.8':
-    resolution: {integrity: sha512-64Yzo+J4fEk7Kf9SMnVdVxC+Y2A2e/L86QTP9JjGQ57lsddyELLpbBcNMxSJggre2T1AvISwwSrOApkBAHDqNA==}
+  '@biomejs/cli-linux-x64-musl@2.6.10':
+    resolution: {integrity: sha512-stw0eamOkE2DJc3WwuC1KEBo9PGPmE6TJf/1ZHNXfR7JWYgspfRA9WimmFG1Nua2QWQP9+t2znkJfRFKamDLGw==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@biomejs/cli-linux-x64@2.6.8':
-    resolution: {integrity: sha512-XIk3pLQT56I6Tti+u0DF8FtSNXjCMTPbxVTzfJ9cS2t1ImVKvrqV5b52GuEaJg6/wuiXvz0sjfb5saB4TPRjzA==}
+  '@biomejs/cli-linux-x64@2.6.10':
+    resolution: {integrity: sha512-GcVJ9SJjWBMQUgwn+VQwEzN5mlKk/XQRlK+Bunu25FohZOtr9wtygIKQSS+9ChWoauUbN/4Y/nFTltng5XghRA==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@biomejs/cli-win32-arm64@2.6.8':
-    resolution: {integrity: sha512-ezjCEZzHIWE2pdh83a7zLVcAAcDaERcTcvfA7uWlxqz/1CuDxgtfO19pDg9B6YY4wKYIDvYBw2QCMnqIshSwmw==}
+  '@biomejs/cli-win32-arm64@2.6.10':
+    resolution: {integrity: sha512-Fmv2JxQbQRmx7qSMFZslzzcQVbQq4wo6wfXmql0w8AP6oa5EFPDDuh131kiGMjdmeXyxpc5l1JGhWT+tEOqgsQ==}
     engines: {node: '>=14.21.3'}
     cpu: [arm64]
     os: [win32]
 
-  '@biomejs/cli-win32-x64@2.6.8':
-    resolution: {integrity: sha512-cD6HvGczZUiAYsY8s2TxxXj2AHFzEdMomvVJfEjzOjBM45nGqIDfBpbtvwGQzDCN8X2yKKk9u1jnDZisT2nxIg==}
+  '@biomejs/cli-win32-x64@2.6.10':
+    resolution: {integrity: sha512-JxmB7xWbMJxYhuEh/3E3GuVyp0aU1Yzw2RZDF6IstobKAlpXvh3FjBx1F6g66sETvqPuBzE6l2CNGWdptIILPA==}
     engines: {node: '>=14.21.3'}
     cpu: [x64]
     os: [win32]
@@ -871,26 +806,17 @@ packages:
   '@emnapi/core@1.11.3':
     resolution: {integrity: sha512-zLpS5asjEb7lq8jYLq37N6XKaE41DIexlY1rF/z4/tIl3wo13Sqm28fRyfIsKZD+NZ8mM5RoKkpW/rBcuoSZSg==}
 
-  '@emnapi/core@2.0.0-beta.2':
-    resolution: {integrity: sha512-MzCVoWtcg4Pm2B3je5mMvYMvj3MmBKw+fU7vbsJc9/iT8ip6/eYIHo/Dsm/mr+wsHB6SEyJDuxB09Yy6r/8+4A==}
-
   '@emnapi/runtime@1.11.1':
     resolution: {integrity: sha512-vgj7R3y3Wgx24IQaGPA/R6YFXLHVMOZ0uVEyIQPaWs+rd1AzfEMXlAC22FYwO1XkKR6NPsq7mUandH8oIRdZFw==}
 
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
-  '@emnapi/runtime@2.0.0-beta.2':
-    resolution: {integrity: sha512-JcrSPzPvZuNZvJqPTF9Fw25LbOJ8avzFVlaf2grmH4Cku0oGP47tRgqPZadcfj3YoZMHkFVnCYFbQM8I+i5QEw==}
-
   '@emnapi/wasi-threads@1.2.2':
     resolution: {integrity: sha512-c95qOXkHdydNKhscBTebqEC1CVAZpyqOfVfBzQ1qgzyl3gfeldUjIggDbIZgDKsHLgnsM+igH7TJ/eAasaVuMA==}
 
   '@emnapi/wasi-threads@1.2.3':
     resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
-
-  '@emnapi/wasi-threads@2.2.0':
-    resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -1357,13 +1283,6 @@ packages:
       '@emnapi/core': ^1.7.1 || ^2.0.0-alpha.4
       '@emnapi/runtime': ^1.7.1 || ^2.0.0-alpha.4
 
-  '@napi-rs/wasm-runtime@1.2.6':
-    resolution: {integrity: sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==}
-    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
-    peerDependencies:
-      '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
-      '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
-
   '@napi-rs/wasm-runtime@1.2.7':
     resolution: {integrity: sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
@@ -1443,11 +1362,8 @@ packages:
   '@outerbase/sdk-transform@1.0.8':
     resolution: {integrity: sha512-M9EGGwRXUZ7xuX012sIZpsT92Bx1dewac9iubTHsC+/6IGVM678+Vkv44bcDL5Lx6ol+FQ2Exq1TU+OGOmYFEg==}
 
-  '@oxc-project/types@0.156.0':
-    resolution: {integrity: sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==}
-
-  '@oxc-project/types@0.159.0':
-    resolution: {integrity: sha512-QWjWhxheluOJ82kDHNyps00UvRpQCtI34B5A/SzpgQycUD/79FuvT4I0aQIfE/bdPwKmX4QPftnywFBH6FxJhQ==}
+  '@oxc-project/types@0.160.0':
+    resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
 
   '@parcel/watcher-android-arm64@2.6.0':
     resolution: {integrity: sha512-trgpLSCKRC/huFjXX/Smh+0sWe4+YtKfktIToiMl59ghz7z+qkH6kMvNnUbLyRs9N11t8l4svSCs1+5B3rOAhA==}
@@ -1568,204 +1484,103 @@ packages:
     resolution: {integrity: sha512-pmNVGuooS30Mm7YbZd5T7E5zYVO6D5Ct91sn4T39mUvMUc3sCGridcnhAufL1/Bz2QzAtzEn0agNrdk3+5yWzw==}
     hasBin: true
 
-  '@rolldown/binding-android-arm-eabi@1.2.19':
-    resolution: {integrity: sha512-e+Ebe0WT+9tbXmNKPIiC8YrWAHYwug3m6i4p3rZGGulfZri1jtI4HslT+OZnFf/OIHowWF71DTlHwXBP2SiA7A==}
+  '@rolldown/binding-android-arm-eabi@1.3.4':
+    resolution: {integrity: sha512-xCW8CkL/ualx/SbYqeG9iK87lJCZGDQ0soE+kaORJ0Bd+pHALyE4qK7BStmEAyYWLEzZ3/biSIpA6/7GDFvzIg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [android]
 
-  '@rolldown/binding-android-arm-eabi@1.3.3':
-    resolution: {integrity: sha512-K1itOg1Xl50XyjLDa4qQZqaYsfiQbFbFRWXOEOupOsGr3whhm5ed4lgySd6Inohv2TB0+sdU4AxORKuS/TGang==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm]
-    os: [android]
-
-  '@rolldown/binding-android-arm64@1.2.19':
-    resolution: {integrity: sha512-hOombrTJ+szt2ciEzS7oCA78lMPBgF5UMQWCJIyNfnrI7GLl8HYoFqCnpL2gcPOaXMqryGCU5ExdQKyDDcC+yA==}
+  '@rolldown/binding-android-arm64@1.3.4':
+    resolution: {integrity: sha512-5lifIO+b/prcM9sx/bkPN4w6UEToEfQ3gjhx0+0neuL+dkYskI792CfAq03T51jc8JFcaYXs2hi3l8RjiH/VWQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [android]
 
-  '@rolldown/binding-android-arm64@1.3.3':
-    resolution: {integrity: sha512-re+E0E3YSJXjEFzdOvBgkVUev1Gg49ileia04qy+Djn0lIMBr7pnwVOYQ+4vc9XbLClCmMziasqXHM7KTmKNKQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [android]
-
-  '@rolldown/binding-darwin-arm64@1.2.19':
-    resolution: {integrity: sha512-XoMA2pwCKGTQzUjPgtRwkedH4WmXhdIPKT6l6oOxd1PUbNodGI6DcBekgN7EC//+x3pfBYX/qL1gNmZAqivw5g==}
+  '@rolldown/binding-darwin-arm64@1.3.4':
+    resolution: {integrity: sha512-RCgxTI4AJQxhVF//BI3ImQOsXTHrF4Eg+f99jBy8WoETA2kSEGFxpnrVmW0leQq/2aBR4R5AC6csmy3rc66e3Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@rolldown/binding-darwin-arm64@1.3.3':
-    resolution: {integrity: sha512-6pMLYsUiQJXPkUj/CG447hOBKtbe+hjWw/wbxe/mucoPKgnLSVRTzey7s0kXfqrjxhDd3gQ2hj6lgUKRumsIzw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [darwin]
-
-  '@rolldown/binding-darwin-x64@1.2.19':
-    resolution: {integrity: sha512-zo8EsSSwMZCY/e+fRnGaX02YGgvJD0yvhNi/9hpGPA2MJ9ZF8dPCw75UGfpI6OpQ/myR/dIYmogRvqiZD0TrXg==}
+  '@rolldown/binding-darwin-x64@1.3.4':
+    resolution: {integrity: sha512-zNPJVVPUaDEj+L0lImoK3rFv2b+Z5gNijI6DWu/fcD3/1TfmRXKb9ZyxbSN+2AhlctqjbNzUvCsMa+EBhnEM4Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [darwin]
 
-  '@rolldown/binding-darwin-x64@1.3.3':
-    resolution: {integrity: sha512-Lz+TskwvhceQgwnP+0ox5ZeL7HDDXHKWVRpOqC1Eo05y6rYyfvvep0msGqC95kQTykXrmGgP6qwJB1NdgNZVhg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [darwin]
-
-  '@rolldown/binding-freebsd-x64@1.2.19':
-    resolution: {integrity: sha512-O8ISAOfI1nj7AuBPd30FSF47z7f7lzlk5poQVGgiikvQuGEBFYvW8ki+UEnT+YJPnNGjQzn304klt4O9FUE7mA==}
+  '@rolldown/binding-freebsd-x64@1.3.4':
+    resolution: {integrity: sha512-upP6g7ZIRy5by1RDQ/EphHIdJ5xK0eUD7sUgfZFWJ49s4XdbYsIvIlAPtrFpayR70Hhf9J22lb4Pm8/9FhrZmg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [freebsd]
 
-  '@rolldown/binding-freebsd-x64@1.3.3':
-    resolution: {integrity: sha512-sIzqNDbA7GFDXU8k9/vcJyV1p45mCe+xHOLo9qD7gdbTbMlwB+SpnFoP7WSpC2iYdGfOX9pjBxCfViRn/Nu3Jw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [freebsd]
-
-  '@rolldown/binding-linux-arm-gnueabihf@1.2.19':
-    resolution: {integrity: sha512-/lYCba5NO0yq4S0jGMH8QTBtkvQxoXjoQWzF5BcWp9MjB9jxVRD1GQDNofkVjcOj30DWyhLIN/4Oe60JKzaONw==}
+  '@rolldown/binding-linux-arm-gnueabihf@1.3.4':
+    resolution: {integrity: sha512-SAX5C5+poMLCxu8dkPF6h5yst40rkzs+9Y3cbPn2OFSydmHjAEprrGi64zGgnYyPIVZfdGUFqJ2fJbfbnHI+mA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
 
-  '@rolldown/binding-linux-arm-gnueabihf@1.3.3':
-    resolution: {integrity: sha512-HYysnZZ7HD3FM5RIBN6wDMoxtOjw4LS9HhRuQ57MsZt5XGpGRPxVpplvr7vUXRN+9MD8zb6vn1JRP06PXIuMYQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm]
-    os: [linux]
-
-  '@rolldown/binding-linux-arm64-gnu@1.2.19':
-    resolution: {integrity: sha512-pm/apFMBnSbFb3O6nG5pHO1iqHhZrjGDFEjSm+ot9J17XXPvH9L90y5h+jgfHCE+Qdlsvy8qKEcU4VKxgjD+vA==}
+  '@rolldown/binding-linux-arm64-gnu@1.3.4':
+    resolution: {integrity: sha512-nwHqdlRZS6GWBef3dG5/pMY6RNTBBUjj7s0Da+m6xsFpe7jx6IC46SLZcCu8f46JOfCovZmwnrz51EzGE+7Fyw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@rolldown/binding-linux-arm64-gnu@1.3.3':
-    resolution: {integrity: sha512-XAyLqWSoEKVc8wsDbCIz5o2sBY6ye+0YByK9ib5QxFReoM1KHyThSHsdUODa1DKNzlEfae+p9QwK62LsVwo6Nw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
-
-  '@rolldown/binding-linux-arm64-musl@1.2.19':
-    resolution: {integrity: sha512-K1SmQp3FFichn8oqrNIwvFoZ5wcvjC7goBzpaMNvLf9FZc+QB/QvLmnpJZgAAGHiD980tP8FZZnXk2K94rvlxg==}
+  '@rolldown/binding-linux-arm64-musl@1.3.4':
+    resolution: {integrity: sha512-Gr78X2ur/AgLCkmZgHffk/FerIX8S5zb/eII4bCcvJo0ANzeXhTShahdNbpnY6bpiszIAgIfiuKS9ziziWsamw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@rolldown/binding-linux-arm64-musl@1.3.3':
-    resolution: {integrity: sha512-oVyicDPj6vUVFRnuoQS7M2Ab8EkGWoq3a5ntyQqjtZoXfgVykIJqN2IAJSi9q9UyNoQUW0vbBLQSgGtlPJ40Kg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [linux]
-    libc: [musl]
-
-  '@rolldown/binding-linux-ppc64-gnu@1.2.19':
-    resolution: {integrity: sha512-I0xwD57jP/3A7+5UPZin2w8Y7XHEmEM5zqpYZOcQ45MlNW6tUJUziymV3yRr7rL4vwyfEcRsRksC4a7Kc08p5Q==}
+  '@rolldown/binding-linux-ppc64-gnu@1.3.4':
+    resolution: {integrity: sha512-o9Wcn8nWrsQasaBRYM4d//FwhlBsTJYWkPVlhlt6FwzpwEoovY4IopRZjk5Fq3+ntRuSDORJjF/nA8sFeF2q6w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@rolldown/binding-linux-ppc64-gnu@1.3.3':
-    resolution: {integrity: sha512-k7aFSWgUoi/X7jCst7UEof7pS5jc5ymD8mT/pdFE+pO1IBBI2+JU5Os4HEDqS/tYhetRggwM7MOiLP3cg1bSBQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [ppc64]
-    os: [linux]
-    libc: [glibc]
-
-  '@rolldown/binding-linux-s390x-gnu@1.2.19':
-    resolution: {integrity: sha512-BrtEHT24SNXj9HiXqy+s/kXiSiQGt6EKCPUlRirAoIioVxKGnbXBUEkbZASAei7iZJB0/Ynm+0JP00Ipx7AnSw==}
+  '@rolldown/binding-linux-s390x-gnu@1.3.4':
+    resolution: {integrity: sha512-UDWu4jkVcx2kiBKm3Ec//4lVCbeTWj8gmJ9SyLWCdLWtTlyq7fQVeVV/14nXvRtSLErvJ2+yA/Ux5taS31Y17Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@rolldown/binding-linux-s390x-gnu@1.3.3':
-    resolution: {integrity: sha512-D5mxHpr1qIb1Pt5UT+Bm2p6vJ7+VxcxWcxZCYVDFzZwWRq9iLiEg4/ROsaXFQl1O8sDQZZJ55UoRWWMK64uH5w==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [s390x]
-    os: [linux]
-    libc: [glibc]
-
-  '@rolldown/binding-linux-x64-gnu@1.2.19':
-    resolution: {integrity: sha512-rm75/9DkHKeU2WnA8w4X94WGYgLlDCFCfkQC+4bguVJmC/jvDRv2B+2wLOYhyE0fVuv7//Ckk39OoOufyCu76Q==}
+  '@rolldown/binding-linux-x64-gnu@1.3.4':
+    resolution: {integrity: sha512-W9mGtTa0w4fWh8RLMNPyaEhhcuqUfO07Q4I1bBc4PDMNg7gQSw0yPQNQ3D0qwbkXwxbyL4YrIzc8n6k1vuFExQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@rolldown/binding-linux-x64-gnu@1.3.3':
-    resolution: {integrity: sha512-nmW1O4BbNEmQI9+KTHbJgbDv0EuyZy64oBnRlMCtLJ8lQMIJ/H/iziQ0g2IUlHEhNrSebGvs9cRrlRj8oEfP+g==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
-
-  '@rolldown/binding-linux-x64-musl@1.2.19':
-    resolution: {integrity: sha512-irh/4+iYFM4GAzpluDErgjz89bj6NDtqqMAG/6O1LG38Ed3NpyebzCpcVNkFW8uhy+/3/BocUvnXDR33CXWe9A==}
+  '@rolldown/binding-linux-x64-musl@1.3.4':
+    resolution: {integrity: sha512-8B+ofyQZ7/aCmkqnyMonPr5zKLqMVNczhRGFNtdIuItiwNn8iQWJawMq2E58r7bxD1XEbtRRsULY/eCWwZQ01Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@rolldown/binding-linux-x64-musl@1.3.3':
-    resolution: {integrity: sha512-ivU4JFHK5nFzrRbzp3+vwYdLj8mFckH4oz3hEl5LH/YeThr9/m2N2vF3NvLevtHq6e0COimgrEVyYTwQhh4ODg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-    libc: [musl]
-
-  '@rolldown/binding-openharmony-arm64@1.2.19':
-    resolution: {integrity: sha512-+KWTWNoPt+CfSq94CiceWu3yPE+QzkaG+phPyz9G60tmZLwfQkcA4AeksafzvJAw4pvg1mcd5a1TkUqVv0s4JA==}
+  '@rolldown/binding-openharmony-arm64@1.3.4':
+    resolution: {integrity: sha512-TlD0FSZaC7o2B4NCe9V5N11ugTnhzTM9ksj4sgRLvrKosDzjEkvlsTX3ehkw4ZlPv8AADimZZTvJGEa16pfXug==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [openharmony]
 
-  '@rolldown/binding-openharmony-arm64@1.3.3':
-    resolution: {integrity: sha512-XxZoRIkNZ/7pFgvOA8QJmx3uFjMyVz7zS2/urzlaFffoOGclDvpUAMu3AHKT551E8JBKXLxIjpYxYMdF6Mz9vQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [openharmony]
-
-  '@rolldown/binding-wasm32-wasi@1.2.19':
-    resolution: {integrity: sha512-7EH+skOsl5qpWnK0vzamgJFhOv1cwxQpsxm8tI883K9fur5c27p8q87fzEO6BbBPabA2/+s/zR63/pLc137iOg==}
+  '@rolldown/binding-wasm32-wasi@1.3.4':
+    resolution: {integrity: sha512-jwO8P3o53ygo7b5061B7BeaJ1BGv3BKZ6jroFdw/01qWry7Z+qNBlDvulzbTle5s/A0Fc1FRgsTxrke9DvsSbA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [wasm32]
 
-  '@rolldown/binding-wasm32-wasi@1.3.3':
-    resolution: {integrity: sha512-bBl1MB2gF26PSPy3CiDLiv+A6JGI546WbsDR34LfKAywSGeBeQXaDanoDG6QdZDJs53M1QyJir5MTKTu1n4ptA==}
-    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
-    cpu: [wasm32]
-
-  '@rolldown/binding-win32-arm64-msvc@1.2.19':
-    resolution: {integrity: sha512-3Q1Yg1Q7tEvBWoZf5rFvG/GKZQPgwfru+p4wBajDfJFBs0SHCpL++dfTjW9gyAKd1T7ZpIYvdaUax7Pa/IhFVQ==}
+  '@rolldown/binding-win32-arm64-msvc@1.3.4':
+    resolution: {integrity: sha512-8adGMrNtrdzi2WD1ozhYapER59gD8Q/DV6SCKJlyG2HqULPdeQUBvMa33lTsiEYwIqTZUaIU2MmvPp5f1wbtXA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [win32]
 
-  '@rolldown/binding-win32-arm64-msvc@1.3.3':
-    resolution: {integrity: sha512-6rZur0hyen4LPhOxWIg7az1YX+Eo8Vvauc0D6lFYGK/QCvN+1XpnB8aFe3jQc/PBUGIReJJnLX3sS8h33/5v7A==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [arm64]
-    os: [win32]
-
-  '@rolldown/binding-win32-x64-msvc@1.2.19':
-    resolution: {integrity: sha512-y/sqRRc6d7hECzOFc5n3LSeqctmIp9mMjY1Kq4s14uLPd/LZ4z7i1zrW6fMtp2mPeuQIC4e6ULMcwQzMomqQag==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [win32]
-
-  '@rolldown/binding-win32-x64-msvc@1.3.3':
-    resolution: {integrity: sha512-Ggzyuq1mN7claruAZH10aiiM1N3LRCoMP5xDXPdU514ulL0D2bksCWgFqEmEM2/pDzEP7Dq+dcv7IH452jtr1w==}
+  '@rolldown/binding-win32-x64-msvc@1.3.4':
+    resolution: {integrity: sha512-rIMjtESdXJCIoOiUTroQ1Y1rjVDZkuUVRUxs3APX2vNv175D7TDWvzdELiIhzGq9cUNUFat+co+PTmPHPqSREg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -2079,8 +1894,8 @@ packages:
     peerDependencies:
       astro: ^4.5 || ^5.1.0 || ^6.0.0 || ^7.0.0
 
-  astro@7.4.13:
-    resolution: {integrity: sha512-tcpMXEB9jypYzbnzT/g6yxL0jRkFlj3WsvxcWgsxRjPBUE6r81qLo/7kN5GMWz6hC7spzrg6fvCeL2HG0Bl68g==}
+  astro@7.4.14:
+    resolution: {integrity: sha512-sMmTJj1MqMUTp0XgV0Hiz9K1KQoS5nEzMNYNtUV23fMdExW0a10P1Z+Or8hm+znnEwcivHO5iuH1LwH6Gp+txg==}
     engines: {node: '>=22.23.4', npm: '>=9.6.5', pnpm: '>=7.1.0'}
     hasBin: true
     peerDependencies:
@@ -2159,10 +1974,6 @@ packages:
   chokidar@5.0.0:
     resolution: {integrity: sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==}
     engines: {node: '>= 20.19.0'}
-
-  ci-info@4.4.0:
-    resolution: {integrity: sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg==}
-    engines: {node: '>=8'}
 
   ci-info@4.5.0:
     resolution: {integrity: sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==}
@@ -2275,8 +2086,8 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
-  devalue@6.0.3:
-    resolution: {integrity: sha512-3woMEITftG1wKeO/4d/QXH1DVKctTSZg3jNGPpjp9hNr5Hos8MCFF5McTML5ZtgKDObm2R591B0spRp2IVernA==}
+  devalue@6.0.4:
+    resolution: {integrity: sha512-8L3d5HaKt6/wnWKRtwmJu7qrLM6YiGb6mxktIFfgjQzQzIAR5vAZdHioZv/252Pp4SN/xu47oxe7RlwoZzWTTA==}
     engines: {node: '>=18'}
 
   devlop@1.1.0:
@@ -2322,8 +2133,8 @@ packages:
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
 
-  effect@3.22.5:
-    resolution: {integrity: sha512-AdIU4llI19BzhJ4xUBZix7kS8oiYSlCsJ61j3UM3UyJw9ecDrsrrweDFm/Ku1nHbJWMLoynK+1Me4it3Zkmjpw==}
+  effect@3.22.6:
+    resolution: {integrity: sha512-9BPRUonaI5QXfm7Ce64XuNtLGuCnOnc/1WtNohCArIPm2MWI9B4X7H4rbcF1hGxRb7pC0l9+7qoftkOfW0zfeg==}
 
   effectify@0.3.2:
     resolution: {integrity: sha512-Pj5uHwiKH7V5SUrTdBGVKyFFoq9A4YKyNOWgZv2k5JUmEa65TMU4Lra9KD2sBjK7HTWe1RWFk9xNZvrVe9blkg==}
@@ -2364,8 +2175,8 @@ packages:
     resolution: {integrity: sha512-xUtoPkMggbz0MPyPiIWr1Kp4aeWJjDZ6SMvURhimjdZgsRuDplF5/s9hcgGhyXMhs+6vpnuoiZ2kFiu3FMnS8Q==}
     engines: {node: '>=18'}
 
-  es-module-lexer@3.0.4:
-    resolution: {integrity: sha512-BldNY5mwkVu+cQ5Ymn3e6hB9Sx8XHx4ZevWbiUyZbfKxJxYO27Hf0wfzkxIaD5CAJMaGl3YspKELj0ff/7nCMA==}
+  es-module-lexer@3.0.5:
+    resolution: {integrity: sha512-RNq2lKJw53c7z9QRHeiKeA6Ez0oikOqiBGdmxQhKDxEiOX1g5QJR4IoFVwicn8uCZcRWNrXC3NZaJihgK7aEbg==}
 
   esbuild@0.28.2:
     resolution: {integrity: sha512-HKVLS8dvII+xoKW9kmqxbRKrnWEXfJJr/FZhhJmiqIB0e053QNYFqOBouTMO/k5sID4MvCiUCvv8b9M4h32wIA==}
@@ -2726,9 +2537,6 @@ packages:
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
-  magic-string@1.4.3:
-    resolution: {integrity: sha512-z12OxmaPGE0F4xlpGdjuAUckipLpQlTAuAmyGhNoD7ODpYUzvDfvtxUbjM/jwznyP178oju/KDdyi220wNJ0RQ==}
-
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
@@ -2925,6 +2733,12 @@ packages:
     resolution: {integrity: sha512-FixtE239Gl6Gz0ZGCK0WzvNwObNCIwVT+L7zQcf1QgcA6AzBxblzqe9OT88qiucNkhsjSOqiogSaF5jVbJiqSA==}
     engines: {node: ^20.0.0 || >=22.0.0}
 
+  napi-windows-process-start-time@0.1.0:
+    resolution: {integrity: sha512-zHxhzKsIFu3elch3eFw69WEUGc79DFhbc3nD/WEOzWL/pFFLZRW13EHnuO0c+0YjncE5uCaS9ICHxOBXkb6vPw==}
+    engines: {node: '>=20'}
+    cpu: [x64, arm64]
+    os: [win32]
+
   neotraverse@1.0.2:
     resolution: {integrity: sha512-DLMUFnyCrRAncRJhDC2yNbSTcpEukp+nczID/na3XdIHQFokPveK69xel642cQHgUGszctsOSeCePqPpY25W6Q==}
     engines: {node: '>= 10'}
@@ -3028,8 +2842,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  postcss@8.5.33:
-    resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
   preact-render-to-string@6.8.0:
@@ -3173,13 +2987,8 @@ packages:
   retext@9.0.0:
     resolution: {integrity: sha512-sbMDcpHCNjvlheSgMfEcVrZko3cDzdbe1x/e7G66dFp0Ff7Mldvi2uv6JkJQzdRcvLYE8CA8Oe8siQx8ZOgTcA==}
 
-  rolldown@1.2.19:
-    resolution: {integrity: sha512-QIiV1J9d0pzN4jeeTH4sjPy0AZ6cAy2cG0ExeoE1+U8Rvj+hR3gYkokx0YbeUNGlZqiQJJ2utcETe0oKXwzsuA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    hasBin: true
-
-  rolldown@1.3.3:
-    resolution: {integrity: sha512-ksB1g74e7haRy02OYm4lOQAlr6sK6hBpAY5R+YC30Gkv4L1COwF6M9umBAYAPxWpGow6Vr+IXtyDjH9fq7A+Zg==}
+  rolldown@1.3.4:
+    resolution: {integrity: sha512-p2rq4bfBmF0M6yaR8+A89fbkBQynZI2fxUW4G07eq9kpctAkpo7q5BZ4X4Mo4XZ7HHROu33cX9PeopUFN6u+2Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3208,9 +3017,6 @@ packages:
   send@1.2.1:
     resolution: {integrity: sha512-1gnZf7DFcoIcajTjTwjwuDjzuz4PPcY2StKPlsGAQ1+YH20IRVrBaXSWmdjowTJ6u8Rc01PoYOGHXfP1mYcZNQ==}
     engines: {node: '>= 18'}
-
-  server-destroy@1.0.1:
-    resolution: {integrity: sha512-rb+9B5YBIEzYcD6x2VKidaa+cqYBJQKnU4oe4E3ANwRRN56yk/ua1YCJT1n21NTS8w6CcOclAKNP3PhdCXKYtQ==}
 
   setprototypeof@1.2.0:
     resolution: {integrity: sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw==}
@@ -3265,6 +3071,10 @@ packages:
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
+
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
 
   source-map@0.7.6:
     resolution: {integrity: sha512-i5uvt8C3ikiWeNZSVZNWcfZPItFQOsYTUAOkcUPGd8DqDy1uOUikjt5dG+uRlwyvR108Fb9DOd4GvXfT0N2/uQ==}
@@ -3339,6 +3149,10 @@ packages:
 
   tinyexec@1.3.1:
     resolution: {integrity: sha512-GCvB3aoys96IuDFBMcTB46JOR6mdMtAToqwiW8JlWhsoh1mhHi/xn9ss/Dg7N555GiJyEt2qzoG/NHCwM6h1EA==}
+    engines: {node: '>=18'}
+
+  tinyexec@1.4.0:
+    resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -3524,8 +3338,8 @@ packages:
     peerDependencies:
       vite: 5.x || 6.x || 7.x || 8.x
 
-  vite@8.3.8:
-    resolution: {integrity: sha512-LzOn3h9rG/0vhLdXrV4yJ4QFA9eEoqCl+Yx+kGJd7aB9w6nfNgVHKSYwLPZUHrz4ZGa+t+kXjV9itvcHDLQouA==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -3567,8 +3381,8 @@ packages:
       yaml:
         optional: true
 
-  vitefu@1.1.3:
-    resolution: {integrity: sha512-ub4okH7Z5KLjb6hDyjqrGXqWtWvoYdU3IGm/NorpgHncKoLTCfRIbvlhBm7r0YstIaQRYlp4yEbFqDcKSzXSSg==}
+  vitefu@1.1.4:
+    resolution: {integrity: sha512-qbEIDswfXH3x3IYRMScl/bf1AVW0dn7Z8qkr7g7nohkusfuC7tcFa7t5EoTOz60AunosLM9sDrDjHxsX+Up+CQ==}
     peerDependencies:
       vite: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
     peerDependenciesMeta:
@@ -3782,53 +3596,25 @@ snapshots:
       - prettier
       - prettier-plugin-astro
 
-  '@astrojs/compiler-binding-android-arm64@0.5.1':
-    optional: true
-
   '@astrojs/compiler-binding-android-arm64@0.5.3':
-    optional: true
-
-  '@astrojs/compiler-binding-darwin-arm64@0.5.1':
     optional: true
 
   '@astrojs/compiler-binding-darwin-arm64@0.5.3':
     optional: true
 
-  '@astrojs/compiler-binding-darwin-x64@0.5.1':
-    optional: true
-
   '@astrojs/compiler-binding-darwin-x64@0.5.3':
-    optional: true
-
-  '@astrojs/compiler-binding-linux-arm64-gnu@0.5.1':
     optional: true
 
   '@astrojs/compiler-binding-linux-arm64-gnu@0.5.3':
     optional: true
 
-  '@astrojs/compiler-binding-linux-arm64-musl@0.5.1':
-    optional: true
-
   '@astrojs/compiler-binding-linux-arm64-musl@0.5.3':
-    optional: true
-
-  '@astrojs/compiler-binding-linux-x64-gnu@0.5.1':
     optional: true
 
   '@astrojs/compiler-binding-linux-x64-gnu@0.5.3':
     optional: true
 
-  '@astrojs/compiler-binding-linux-x64-musl@0.5.1':
-    optional: true
-
   '@astrojs/compiler-binding-linux-x64-musl@0.5.3':
-    optional: true
-
-  '@astrojs/compiler-binding-wasm32-wasi@0.5.1':
-    dependencies:
-      '@emnapi/core': 1.11.3
-      '@emnapi/runtime': 1.11.3
-      '@napi-rs/wasm-runtime': 1.2.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
     optional: true
 
   '@astrojs/compiler-binding-wasm32-wasi@0.5.3':
@@ -3838,30 +3624,11 @@ snapshots:
       '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
     optional: true
 
-  '@astrojs/compiler-binding-win32-arm64-msvc@0.5.1':
-    optional: true
-
   '@astrojs/compiler-binding-win32-arm64-msvc@0.5.3':
-    optional: true
-
-  '@astrojs/compiler-binding-win32-x64-msvc@0.5.1':
     optional: true
 
   '@astrojs/compiler-binding-win32-x64-msvc@0.5.3':
     optional: true
-
-  '@astrojs/compiler-binding@0.5.1':
-    optionalDependencies:
-      '@astrojs/compiler-binding-android-arm64': 0.5.1
-      '@astrojs/compiler-binding-darwin-arm64': 0.5.1
-      '@astrojs/compiler-binding-darwin-x64': 0.5.1
-      '@astrojs/compiler-binding-linux-arm64-gnu': 0.5.1
-      '@astrojs/compiler-binding-linux-arm64-musl': 0.5.1
-      '@astrojs/compiler-binding-linux-x64-gnu': 0.5.1
-      '@astrojs/compiler-binding-linux-x64-musl': 0.5.1
-      '@astrojs/compiler-binding-wasm32-wasi': 0.5.1
-      '@astrojs/compiler-binding-win32-arm64-msvc': 0.5.1
-      '@astrojs/compiler-binding-win32-x64-msvc': 0.5.1
 
   '@astrojs/compiler-binding@0.5.3':
     optionalDependencies:
@@ -3875,10 +3642,6 @@ snapshots:
       '@astrojs/compiler-binding-wasm32-wasi': 0.5.3
       '@astrojs/compiler-binding-win32-arm64-msvc': 0.5.3
       '@astrojs/compiler-binding-win32-x64-msvc': 0.5.3
-
-  '@astrojs/compiler-rs@0.5.1':
-    dependencies:
-      '@astrojs/compiler-binding': 0.5.1
 
   '@astrojs/compiler-rs@0.5.3':
     dependencies:
@@ -3896,6 +3659,17 @@ snapshots:
       unified: 11.0.5
 
   '@astrojs/internal-helpers@0.13.2':
+    dependencies:
+      '@types/hast': 3.0.5
+      '@types/mdast': 4.0.4
+      picomatch: 4.0.7
+      retext-smartypants: 6.2.0
+      shiki: 4.6.0
+      smol-toml: 1.9.1
+      unified: 11.0.5
+      yaml: 2.9.1
+
+  '@astrojs/internal-helpers@0.13.3':
     dependencies:
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
@@ -3933,17 +3707,16 @@ snapshots:
 
   '@astrojs/markdown-satteri@0.4.10':
     dependencies:
-      '@astrojs/internal-helpers': 0.13.2
+      '@astrojs/internal-helpers': 0.13.3
       '@astrojs/prism': 4.1.2
       github-slugger: 2.0.0
       satteri: 0.11.7
 
-  '@astrojs/node@11.1.14(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@astrojs/node@11.1.15(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
-      '@astrojs/internal-helpers': 0.13.2
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      '@astrojs/internal-helpers': 0.13.3
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       send: 1.2.1
-      server-destroy: 1.0.1
     transitivePeerDependencies:
       - supports-color
 
@@ -3955,11 +3728,11 @@ snapshots:
       preact: 11.2.0(preact-render-to-string@6.8.0)
       preact-render-to-string: 6.8.3(preact@11.2.0)
 
-  '@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@11.2.0)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@astrojs/preact@6.1.6(@babel/core@7.29.7)(preact@11.2.0)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.13.2
       '@astrojs/preact-renderer': 0.1.3(preact@11.2.0)
-      '@preact/preset-vite': 2.10.6(@babel/core@7.29.7)(preact@11.2.0)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      '@preact/preset-vite': 2.10.6(@babel/core@7.29.7)(preact@11.2.0)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
       preact: 11.2.0(preact-render-to-string@6.8.0)
     transitivePeerDependencies:
       - '@babel/core'
@@ -3976,24 +3749,29 @@ snapshots:
       '@oslojs/encoding': 1.1.0
       clsx: 2.1.1
 
+  '@astrojs/runtime@0.1.3':
+    dependencies:
+      '@oslojs/encoding': 1.1.0
+      clsx: 2.1.1
+
   '@astrojs/telemetry@3.4.2':
     dependencies:
-      ci-info: 4.4.0
+      ci-info: 4.5.0
       dset: 3.1.4
       is-docker: 4.0.0
       package-manager-detector: 1.9.0
 
-  '@astrojs/vite-plugin-astro@0.1.3(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@astrojs/vite-plugin-astro@0.1.4(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
-      '@astrojs/compiler-rs': 0.5.1
-      '@astrojs/internal-helpers': 0.13.2
-      '@astrojs/runtime': 0.1.2
+      '@astrojs/compiler-rs': 0.5.3
+      '@astrojs/internal-helpers': 0.13.3
+      '@astrojs/runtime': 0.1.3
       common-ancestor-path: 2.0.0
-      devalue: 6.0.3
-      magic-string: 1.4.3
-      rolldown: 1.2.19
+      devalue: 6.0.4
+      magic-string: 1.4.5
+      rolldown: 1.3.4
       smol-toml: 1.9.1
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       zod: 4.6.7
 
   '@astrojs/yaml2ts@0.2.4':
@@ -4142,47 +3920,47 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@biomejs/biome@2.6.8':
+  '@biomejs/biome@2.6.10':
     optionalDependencies:
-      '@biomejs/cli-android-arm64': 2.6.8
-      '@biomejs/cli-android-x64': 2.6.8
-      '@biomejs/cli-darwin-arm64': 2.6.8
-      '@biomejs/cli-darwin-x64': 2.6.8
-      '@biomejs/cli-linux-arm64': 2.6.8
-      '@biomejs/cli-linux-arm64-musl': 2.6.8
-      '@biomejs/cli-linux-x64': 2.6.8
-      '@biomejs/cli-linux-x64-musl': 2.6.8
-      '@biomejs/cli-win32-arm64': 2.6.8
-      '@biomejs/cli-win32-x64': 2.6.8
+      '@biomejs/cli-android-arm64': 2.6.10
+      '@biomejs/cli-android-x64': 2.6.10
+      '@biomejs/cli-darwin-arm64': 2.6.10
+      '@biomejs/cli-darwin-x64': 2.6.10
+      '@biomejs/cli-linux-arm64': 2.6.10
+      '@biomejs/cli-linux-arm64-musl': 2.6.10
+      '@biomejs/cli-linux-x64': 2.6.10
+      '@biomejs/cli-linux-x64-musl': 2.6.10
+      '@biomejs/cli-win32-arm64': 2.6.10
+      '@biomejs/cli-win32-x64': 2.6.10
 
-  '@biomejs/cli-android-arm64@2.6.8':
+  '@biomejs/cli-android-arm64@2.6.10':
     optional: true
 
-  '@biomejs/cli-android-x64@2.6.8':
+  '@biomejs/cli-android-x64@2.6.10':
     optional: true
 
-  '@biomejs/cli-darwin-arm64@2.6.8':
+  '@biomejs/cli-darwin-arm64@2.6.10':
     optional: true
 
-  '@biomejs/cli-darwin-x64@2.6.8':
+  '@biomejs/cli-darwin-x64@2.6.10':
     optional: true
 
-  '@biomejs/cli-linux-arm64-musl@2.6.8':
+  '@biomejs/cli-linux-arm64-musl@2.6.10':
     optional: true
 
-  '@biomejs/cli-linux-arm64@2.6.8':
+  '@biomejs/cli-linux-arm64@2.6.10':
     optional: true
 
-  '@biomejs/cli-linux-x64-musl@2.6.8':
+  '@biomejs/cli-linux-x64-musl@2.6.10':
     optional: true
 
-  '@biomejs/cli-linux-x64@2.6.8':
+  '@biomejs/cli-linux-x64@2.6.10':
     optional: true
 
-  '@biomejs/cli-win32-arm64@2.6.8':
+  '@biomejs/cli-win32-arm64@2.6.10':
     optional: true
 
-  '@biomejs/cli-win32-x64@2.6.8':
+  '@biomejs/cli-win32-x64@2.6.10':
     optional: true
 
   '@bruits/satteri-android-arm64@0.11.7':
@@ -4282,53 +4060,53 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.0
 
-  '@effect/cli@0.77.2(@effect/platform@0.97.4(effect@3.22.5))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
+  '@effect/cli@0.77.2(@effect/platform@0.97.4(effect@3.22.6))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/printer': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)
-      '@effect/printer-ansi': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/printer': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6)
+      '@effect/printer-ansi': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6)
+      effect: 3.22.6
       ini: 4.1.3
       toml: 5.0.1
       yaml: 2.9.1
 
-  '@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
+  '@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/rpc': 0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
-      '@effect/sql': 0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
-      '@effect/workflow': 0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/rpc': 0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
+      '@effect/sql': 0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
+      '@effect/workflow': 0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
+      effect: 3.22.6
       kubernetes-types: 1.30.0
 
-  '@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)':
+  '@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      effect: 3.22.6
       uuid: 11.1.1
 
-  '@effect/platform-node-shared@0.61.2(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
+  '@effect/platform-node-shared@0.61.2(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/cluster': 0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/rpc': 0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
-      '@effect/sql': 0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
+      '@effect/cluster': 0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/rpc': 0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
+      '@effect/sql': 0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
       '@parcel/watcher': 2.6.0
-      effect: 3.22.5
+      effect: 3.22.6
       multipasta: 0.2.9
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
+  '@effect/platform-node@0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/cluster': 0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/platform-node-shared': 0.61.2(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
-      '@effect/rpc': 0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
-      '@effect/sql': 0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/cluster': 0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/platform-node-shared': 0.61.2(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
+      '@effect/rpc': 0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
+      '@effect/sql': 0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
+      effect: 3.22.6
       mime: 3.0.0
       undici: 7.30.1
       ws: 8.22.0
@@ -4336,47 +4114,47 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform@0.97.4(effect@3.22.5)':
+  '@effect/platform@0.97.4(effect@3.22.6)':
     dependencies:
-      effect: 3.22.5
+      effect: 3.22.6
       find-my-way-ts: 0.1.6
       msgpackr: 1.12.1
       multipasta: 0.2.9
 
-  '@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)':
+  '@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/printer': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)
-      '@effect/typeclass': 0.41.0(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/printer': 0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6)
+      '@effect/typeclass': 0.41.0(effect@3.22.6)
+      effect: 3.22.6
 
-  '@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5)':
+  '@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/typeclass': 0.41.0(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/typeclass': 0.41.0(effect@3.22.6)
+      effect: 3.22.6
 
-  '@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)':
+  '@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      effect: 3.22.6
       msgpackr: 1.12.1
 
-  '@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)':
+  '@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/experimental': 0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/experimental': 0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      effect: 3.22.6
       uuid: 11.1.1
 
-  '@effect/typeclass@0.41.0(effect@3.22.5)':
+  '@effect/typeclass@0.41.0(effect@3.22.6)':
     dependencies:
-      effect: 3.22.5
+      effect: 3.22.6
 
-  '@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)':
+  '@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)':
     dependencies:
-      '@effect/experimental': 0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/rpc': 0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5)
-      effect: 3.22.5
+      '@effect/experimental': 0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/rpc': 0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6)
+      effect: 3.22.6
 
   '@emmetio/abbreviation@2.3.3':
     dependencies:
@@ -4412,12 +4190,6 @@ snapshots:
       '@emnapi/wasi-threads': 1.2.3
       tslib: 2.8.1
 
-  '@emnapi/core@2.0.0-beta.2':
-    dependencies:
-      '@emnapi/wasi-threads': 2.2.0
-      tslib: 2.8.1
-    optional: true
-
   '@emnapi/runtime@1.11.1':
     dependencies:
       tslib: 2.8.1
@@ -4427,11 +4199,6 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@emnapi/runtime@2.0.0-beta.2':
-    dependencies:
-      tslib: 2.8.1
-    optional: true
-
   '@emnapi/wasi-threads@1.2.2':
     dependencies:
       tslib: 2.8.1
@@ -4440,11 +4207,6 @@ snapshots:
   '@emnapi/wasi-threads@1.2.3':
     dependencies:
       tslib: 2.8.1
-
-  '@emnapi/wasi-threads@2.2.0':
-    dependencies:
-      tslib: 2.8.1
-    optional: true
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -4766,20 +4528,6 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@napi-rs/wasm-runtime@1.2.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
-    dependencies:
-      '@emnapi/core': 1.11.3
-      '@emnapi/runtime': 1.11.3
-      '@tybys/wasm-util': 0.10.4
-    optional: true
-
-  '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':
-    dependencies:
-      '@emnapi/core': 2.0.0-beta.2
-      '@emnapi/runtime': 2.0.0-beta.2
-      '@tybys/wasm-util': 0.10.4
-    optional: true
-
   '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)':
     dependencies:
       '@emnapi/core': 1.11.1
@@ -4794,56 +4542,56 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@nascencestudio/ipguard@0.1.1(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))':
+  '@nascencestudio/ipguard@0.1.1(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))':
     dependencies:
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)
 
-  '@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))':
+  '@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))':
     dependencies:
       '@preact/signals': 2.11.4(preact@11.2.0)
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       kysely: 0.29.9
       preact: 11.2.0(preact-render-to-string@6.8.0)
       sharp: 0.35.5(@types/node@26.6.4)
-      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)
+      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)
       ultrahtml: 1.7.0
     transitivePeerDependencies:
       - '@types/node'
       - preact-render-to-string
 
-  '@nascencestudio/tapestry-fabric@0.1.1(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))':
+  '@nascencestudio/tapestry-fabric@0.1.1(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))':
     dependencies:
-      '@nascencestudio/tapestry': 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)
+      '@nascencestudio/tapestry': 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)
 
-  '@nascencestudio/tapestry-menus@0.1.2(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))':
+  '@nascencestudio/tapestry-menus@0.1.2(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))':
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop': 4.0.0
       '@atlaskit/pragmatic-drag-and-drop-hitbox': 3.0.0
-      '@nascencestudio/tapestry': 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      '@nascencestudio/tapestry': 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       preact: 11.2.0(preact-render-to-string@6.8.0)
-      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)
+      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@nascencestudio/tapestry-seo@0.2.5(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))':
+  '@nascencestudio/tapestry-seo@0.2.5(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))':
     dependencies:
-      '@nascencestudio/tapestry': 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      '@nascencestudio/tapestry': 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       preact: 11.2.0(preact-render-to-string@6.8.0)
-      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)
+      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))':
+  '@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))':
     dependencies:
       '@atlaskit/pragmatic-drag-and-drop': 4.0.0
       '@atlaskit/pragmatic-drag-and-drop-hitbox': 3.0.0
       '@preact/signals': 2.11.4(preact@11.2.0)
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       preact: 11.2.0(preact-render-to-string@6.8.0)
       prosemirror-commands: 1.7.2
       prosemirror-history: 1.5.2
@@ -4853,19 +4601,19 @@ snapshots:
       prosemirror-state: 1.4.4
       prosemirror-transform: 1.12.7
       prosemirror-view: 1.43.0
-      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)
+      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)
     optionalDependencies:
-      '@nascencestudio/medialibrary': 0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+      '@nascencestudio/medialibrary': 0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@nascencestudio/webforms@0.1.1(@nascencestudio/ipguard@0.1.1(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))':
+  '@nascencestudio/webforms@0.1.1(@nascencestudio/ipguard@0.1.1(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(@nascencestudio/tapestry@0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))':
     dependencies:
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      studiocms: 0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)
     optionalDependencies:
-      '@nascencestudio/ipguard': 0.1.1(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
-      '@nascencestudio/tapestry': 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565)))(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565))
+      '@nascencestudio/ipguard': 0.1.1(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
+      '@nascencestudio/tapestry': 0.7.4(@nascencestudio/medialibrary@0.2.3(@types/node@26.6.4)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e)))(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(preact-render-to-string@6.8.0)(studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e))
 
   '@neon-rs/load@0.0.4': {}
 
@@ -4873,9 +4621,7 @@ snapshots:
 
   '@outerbase/sdk-transform@1.0.8': {}
 
-  '@oxc-project/types@0.156.0': {}
-
-  '@oxc-project/types@0.159.0': {}
+  '@oxc-project/types@0.160.0': {}
 
   '@parcel/watcher-android-arm64@2.6.0':
     optional: true
@@ -4933,19 +4679,19 @@ snapshots:
       '@parcel/watcher-win32-arm64': 2.6.0
       '@parcel/watcher-win32-x64': 2.6.0
 
-  '@preact/preset-vite@2.10.6(@babel/core@7.29.7)(preact@11.2.0)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@preact/preset-vite@2.10.6(@babel/core@7.29.7)(preact@11.2.0)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-react-jsx': 7.29.7(@babel/core@7.29.7)
       '@babel/plugin-transform-react-jsx-development': 7.29.7(@babel/core@7.29.7)
-      '@prefresh/vite': 2.4.12(preact@11.2.0)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      '@prefresh/vite': 2.4.12(preact@11.2.0)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
       '@rollup/pluginutils': 5.4.0
       babel-plugin-transform-hook-names: 1.0.2(@babel/core@7.29.7)
       debug: 4.4.3
       magic-string: 0.30.21
       picocolors: 1.1.1
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      vite-prerender-plugin: 0.5.14(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      vite-prerender-plugin: 0.5.14(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
       zimmerframe: 1.1.5
     transitivePeerDependencies:
       - preact
@@ -4969,7 +4715,7 @@ snapshots:
 
   '@prefresh/utils@1.2.1': {}
 
-  '@prefresh/vite@2.4.12(preact@11.2.0)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@prefresh/vite@2.4.12(preact@11.2.0)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.7
       '@prefresh/babel-plugin': 0.5.4(@babel/core@7.29.7)
@@ -4977,7 +4723,7 @@ snapshots:
       '@prefresh/utils': 1.2.1
       '@rollup/pluginutils': 4.2.1
       preact: 11.2.0(preact-render-to-string@6.8.0)
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -4985,108 +4731,54 @@ snapshots:
     dependencies:
       nopt: 1.0.10
 
-  '@rolldown/binding-android-arm-eabi@1.2.19':
+  '@rolldown/binding-android-arm-eabi@1.3.4':
     optional: true
 
-  '@rolldown/binding-android-arm-eabi@1.3.3':
+  '@rolldown/binding-android-arm64@1.3.4':
     optional: true
 
-  '@rolldown/binding-android-arm64@1.2.19':
+  '@rolldown/binding-darwin-arm64@1.3.4':
     optional: true
 
-  '@rolldown/binding-android-arm64@1.3.3':
+  '@rolldown/binding-darwin-x64@1.3.4':
     optional: true
 
-  '@rolldown/binding-darwin-arm64@1.2.19':
+  '@rolldown/binding-freebsd-x64@1.3.4':
     optional: true
 
-  '@rolldown/binding-darwin-arm64@1.3.3':
+  '@rolldown/binding-linux-arm-gnueabihf@1.3.4':
     optional: true
 
-  '@rolldown/binding-darwin-x64@1.2.19':
+  '@rolldown/binding-linux-arm64-gnu@1.3.4':
     optional: true
 
-  '@rolldown/binding-darwin-x64@1.3.3':
+  '@rolldown/binding-linux-arm64-musl@1.3.4':
     optional: true
 
-  '@rolldown/binding-freebsd-x64@1.2.19':
+  '@rolldown/binding-linux-ppc64-gnu@1.3.4':
     optional: true
 
-  '@rolldown/binding-freebsd-x64@1.3.3':
+  '@rolldown/binding-linux-s390x-gnu@1.3.4':
     optional: true
 
-  '@rolldown/binding-linux-arm-gnueabihf@1.2.19':
+  '@rolldown/binding-linux-x64-gnu@1.3.4':
     optional: true
 
-  '@rolldown/binding-linux-arm-gnueabihf@1.3.3':
+  '@rolldown/binding-linux-x64-musl@1.3.4':
     optional: true
 
-  '@rolldown/binding-linux-arm64-gnu@1.2.19':
+  '@rolldown/binding-openharmony-arm64@1.3.4':
     optional: true
 
-  '@rolldown/binding-linux-arm64-gnu@1.3.3':
-    optional: true
-
-  '@rolldown/binding-linux-arm64-musl@1.2.19':
-    optional: true
-
-  '@rolldown/binding-linux-arm64-musl@1.3.3':
-    optional: true
-
-  '@rolldown/binding-linux-ppc64-gnu@1.2.19':
-    optional: true
-
-  '@rolldown/binding-linux-ppc64-gnu@1.3.3':
-    optional: true
-
-  '@rolldown/binding-linux-s390x-gnu@1.2.19':
-    optional: true
-
-  '@rolldown/binding-linux-s390x-gnu@1.3.3':
-    optional: true
-
-  '@rolldown/binding-linux-x64-gnu@1.2.19':
-    optional: true
-
-  '@rolldown/binding-linux-x64-gnu@1.3.3':
-    optional: true
-
-  '@rolldown/binding-linux-x64-musl@1.2.19':
-    optional: true
-
-  '@rolldown/binding-linux-x64-musl@1.3.3':
-    optional: true
-
-  '@rolldown/binding-openharmony-arm64@1.2.19':
-    optional: true
-
-  '@rolldown/binding-openharmony-arm64@1.3.3':
-    optional: true
-
-  '@rolldown/binding-wasm32-wasi@1.2.19':
+  '@rolldown/binding-wasm32-wasi@1.3.4':
     dependencies:
-      '@emnapi/core': 2.0.0-beta.2
-      '@emnapi/runtime': 2.0.0-beta.2
-      '@napi-rs/wasm-runtime': 1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
+      '@oxc-project/types': 0.160.0
     optional: true
 
-  '@rolldown/binding-wasm32-wasi@1.3.3':
-    dependencies:
-      '@emnapi/core': 2.0.0-beta.2
-      '@emnapi/runtime': 2.0.0-beta.2
-      '@napi-rs/wasm-runtime': 1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
+  '@rolldown/binding-win32-arm64-msvc@1.3.4':
     optional: true
 
-  '@rolldown/binding-win32-arm64-msvc@1.2.19':
-    optional: true
-
-  '@rolldown/binding-win32-arm64-msvc@1.3.3':
-    optional: true
-
-  '@rolldown/binding-win32-x64-msvc@1.2.19':
-    optional: true
-
-  '@rolldown/binding-win32-x64-msvc@1.3.3':
+  '@rolldown/binding-win32-x64-msvc@1.3.4':
     optional: true
 
   '@rolldown/pluginutils@1.0.1': {}
@@ -5144,11 +4836,11 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@studiocms/markdown-remark@1.6.1(@astrojs/internal-helpers@0.11.0)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@studiocms/markdown-remark@1.6.1(@astrojs/internal-helpers@0.11.0)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.11.0
-      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       hast-util-from-html: 2.0.3
       hast-util-is-element: 3.0.0
       hast-util-to-string: 3.0.1
@@ -5169,29 +4861,29 @@ snapshots:
       unified: 11.0.5
       unist-util-visit: 5.1.0
       vfile: 6.0.3
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - effect
       - supports-color
 
-  '@studiocms/md@0.5.1(patch_hash=da73ec54dbd446d69bf0c1468abb7099bb572b9b48bdf9b4048e20d9f30948f9)(@astrojs/internal-helpers@0.11.0)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@studiocms/md@0.5.1(patch_hash=da73ec54dbd446d69bf0c1468abb7099bb572b9b48bdf9b4048e20d9f30948f9)(@astrojs/internal-helpers@0.11.0)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
-      '@studiocms/markdown-remark': 1.6.1(@astrojs/internal-helpers@0.11.0)(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      effect: 3.22.5
+      '@studiocms/markdown-remark': 1.6.1(@astrojs/internal-helpers@0.11.0)(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      effect: 3.22.6
     transitivePeerDependencies:
       - '@astrojs/internal-helpers'
       - astro
       - supports-color
       - vite
 
-  '@studiocms/ui@1.2.2(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@studiocms/ui@1.2.2(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
       '@iconify-json/heroicons': 1.2.3
       '@iconify/types': 2.0.0
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      astro-transition-event-polyfill: 1.2.2(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      astro-transition-event-polyfill: 1.2.2(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
 
   '@traversable/json@0.0.52(@traversable/registry@0.0.49)(fast-check@3.23.2)':
     dependencies:
@@ -5321,26 +5013,26 @@ snapshots:
 
   '@vscode/l10n@0.0.18': {}
 
-  '@withstudiocms/api-spec@0.4.1(a15e79abbcb9251c098e67f0cc3a06e8)':
+  '@withstudiocms/api-spec@0.4.1(dec0e9294df94104f34a485ba0524e4d)':
     dependencies:
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/platform-node': 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
-      '@withstudiocms/sdk': 0.4.2(patch_hash=f04e81f855c68fe68f28fb76bca160e93cd3fd4e8363aa443047877bca272c4c)(@withstudiocms/effect@0.5.3(eeff2c6dfb3d28d19030cb839bdddd70))(@withstudiocms/kysely@0.3.1(@libsql/client@0.18.0)(effect@3.22.5))(effect@3.22.5)(effectify@0.3.2(9501ebcc52f65deee62e2954acdc8e1d))(kysely@0.29.9)(zod@4.6.7)
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      effect: 3.22.5
-      effectify: 0.3.2(9501ebcc52f65deee62e2954acdc8e1d)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/platform-node': 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
+      '@withstudiocms/sdk': 0.4.2(patch_hash=f04e81f855c68fe68f28fb76bca160e93cd3fd4e8363aa443047877bca272c4c)(@withstudiocms/effect@0.5.3(bbe436aa0ea183fcfc51454896288b46))(@withstudiocms/kysely@0.3.1(@libsql/client@0.18.0)(effect@3.22.6))(effect@3.22.6)(effectify@0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1))(kysely@0.29.9)(zod@4.6.7)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      effect: 3.22.6
+      effectify: 0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1)
     transitivePeerDependencies:
       - fast-check
       - zod
 
-  '@withstudiocms/auth-kit@0.2.2(5b861769b1c0a382aa767050d35a73b7)':
+  '@withstudiocms/auth-kit@0.2.2(ff4048b7044b9b1e9f10536d3637358a)':
     dependencies:
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@withstudiocms/effect': 0.5.3(eeff2c6dfb3d28d19030cb839bdddd70)
-      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      effect: 3.22.5
-      effectify: 0.3.2(9501ebcc52f65deee62e2954acdc8e1d)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@withstudiocms/effect': 0.5.3(bbe436aa0ea183fcfc51454896288b46)
+      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      effect: 3.22.6
+      effectify: 0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1)
     transitivePeerDependencies:
       - '@effect/cli'
       - '@effect/platform-node'
@@ -5359,12 +5051,12 @@ snapshots:
       tinyexec: 1.3.1
       wrap-ansi: 10.0.2
 
-  '@withstudiocms/component-registry@0.2.2(89aeba7d7c0144d304a763a9b119ee15)':
+  '@withstudiocms/component-registry@0.2.2(bfaeb3aea346375fec6ae4999f6db47e)':
     dependencies:
-      '@withstudiocms/effect': 0.5.3(eeff2c6dfb3d28d19030cb839bdddd70)
-      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      effect: 3.22.5
+      '@withstudiocms/effect': 0.5.3(bbe436aa0ea183fcfc51454896288b46)
+      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      effect: 3.22.6
       ts-morph: 28.0.0
       ultrahtml: 1.7.0
     transitivePeerDependencies:
@@ -5375,22 +5067,22 @@ snapshots:
       - vite
       - zod
 
-  '@withstudiocms/config-utils@0.3.1(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@withstudiocms/config-utils@0.3.1(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      effect: 3.22.5
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      effect: 3.22.6
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
 
-  '@withstudiocms/effect@0.5.3(eeff2c6dfb3d28d19030cb839bdddd70)':
+  '@withstudiocms/effect@0.5.3(bbe436aa0ea183fcfc51454896288b46)':
     dependencies:
       '@clack/prompts': 1.8.1
-      '@effect/cli': 0.77.2(@effect/platform@0.97.4(effect@3.22.5))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/platform-node': 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      '@effect/cli': 0.77.2(@effect/platform@0.97.4(effect@3.22.6))(@effect/printer-ansi@0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6))(@effect/printer@0.51.0(@effect/typeclass@0.41.0(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/platform-node': 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       deepmerge-ts: 8.0.2
-      effect: 3.22.5
-      effectify: 0.3.2(9501ebcc52f65deee62e2954acdc8e1d)
+      effect: 3.22.6
+      effectify: 0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1)
       micromatch: 4.0.8
       nodemailer: 10.2.1
       socks: 2.8.10
@@ -5398,31 +5090,31 @@ snapshots:
       - fast-check
       - zod
 
-  '@withstudiocms/internal_helpers@0.5.0(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
+  '@withstudiocms/internal_helpers@0.5.0(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))':
     dependencies:
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      effect: 3.22.5
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      effect: 3.22.6
       mdast-util-to-string: 4.0.0
       satteri: 0.10.5
       tinyexec: 1.3.1
       unist-util-visit: 5.1.0
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
 
-  '@withstudiocms/kysely@0.3.1(@libsql/client@0.18.0)(effect@3.22.5)':
+  '@withstudiocms/kysely@0.3.1(@libsql/client@0.18.0)(effect@3.22.6)':
     dependencies:
-      effect: 3.22.5
+      effect: 3.22.6
       kysely: 0.29.6
     optionalDependencies:
       '@libsql/client': 0.18.0
 
-  '@withstudiocms/sdk@0.4.2(patch_hash=f04e81f855c68fe68f28fb76bca160e93cd3fd4e8363aa443047877bca272c4c)(@withstudiocms/effect@0.5.3(eeff2c6dfb3d28d19030cb839bdddd70))(@withstudiocms/kysely@0.3.1(@libsql/client@0.18.0)(effect@3.22.5))(effect@3.22.5)(effectify@0.3.2(9501ebcc52f65deee62e2954acdc8e1d))(kysely@0.29.9)(zod@4.6.7)':
+  '@withstudiocms/sdk@0.4.2(patch_hash=f04e81f855c68fe68f28fb76bca160e93cd3fd4e8363aa443047877bca272c4c)(@withstudiocms/effect@0.5.3(bbe436aa0ea183fcfc51454896288b46))(@withstudiocms/kysely@0.3.1(@libsql/client@0.18.0)(effect@3.22.6))(effect@3.22.6)(effectify@0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1))(kysely@0.29.9)(zod@4.6.7)':
     dependencies:
-      '@withstudiocms/effect': 0.5.3(eeff2c6dfb3d28d19030cb839bdddd70)
-      '@withstudiocms/kysely': 0.3.1(@libsql/client@0.18.0)(effect@3.22.5)
+      '@withstudiocms/effect': 0.5.3(bbe436aa0ea183fcfc51454896288b46)
+      '@withstudiocms/kysely': 0.3.1(@libsql/client@0.18.0)(effect@3.22.6)
       diff: 8.0.4
       diff2html: 3.4.56
-      effect: 3.22.5
-      effectify: 0.3.2(9501ebcc52f65deee62e2954acdc8e1d)
+      effect: 3.22.6
+      effectify: 0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1)
       kysely: 0.29.9
       zod: 4.6.7
 
@@ -5470,19 +5162,19 @@ snapshots:
 
   array-iterate@2.0.1: {}
 
-  astro-transition-event-polyfill@1.2.2(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)):
+  astro-transition-event-polyfill@1.2.2(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)):
     dependencies:
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       pathe: 2.0.3
 
-  astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1):
+  astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1):
     dependencies:
       '@astrojs/compiler-rs': 0.5.3
-      '@astrojs/internal-helpers': 0.13.2
+      '@astrojs/internal-helpers': 0.13.3
       '@astrojs/markdown-satteri': 0.4.10
-      '@astrojs/runtime': 0.1.2
+      '@astrojs/runtime': 0.1.3
       '@astrojs/telemetry': 3.4.2
-      '@astrojs/vite-plugin-astro': 0.1.3(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      '@astrojs/vite-plugin-astro': 0.1.4(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
       '@capsizecss/unpack': 4.0.1
       '@clack/prompts': 1.9.0
       '@oslojs/encoding': 1.1.0
@@ -5491,10 +5183,10 @@ snapshots:
       axobject-query: 4.1.0
       ci-info: 4.5.0
       cookie: 2.0.2
-      devalue: 6.0.3
+      devalue: 6.0.4
       diff: 9.0.0
       dset: 3.1.4
-      es-module-lexer: 3.0.4
+      es-module-lexer: 3.0.5
       flattie: 1.1.1
       fontace: 0.4.1
       get-tsconfig: 5.0.0-beta.6
@@ -5513,20 +5205,20 @@ snapshots:
       package-manager-detector: 1.9.0
       piccolore: 0.1.3
       picomatch: 4.0.7
-      rolldown: 1.3.3
+      rolldown: 1.3.4
       shiki: 4.6.0
       smol-toml: 1.9.1
       svgo: 4.1.0
       tinyclip: 1.0.3
-      tinyexec: 1.3.1
+      tinyexec: 1.4.0
       tinyglobby: 0.2.17
       tinyps: 0.5.2
       ultrahtml: 1.7.0
       unifont: 1.0.3
       unstorage: 1.17.6
       verkit: 0.5.0
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
-      vitefu: 1.1.3(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      vitefu: 1.1.4(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
       xxhash-wasm: 1.1.0
       zod: 4.6.7
     optionalDependencies:
@@ -5624,8 +5316,6 @@ snapshots:
     dependencies:
       readdirp: 5.1.1
 
-  ci-info@4.4.0: {}
-
   ci-info@4.5.0: {}
 
   cli-boxes@4.0.1: {}
@@ -5716,7 +5406,7 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  devalue@6.0.3: {}
+  devalue@6.0.4: {}
 
   devlop@1.1.0:
     dependencies:
@@ -5761,19 +5451,19 @@ snapshots:
 
   ee-first@1.1.1: {}
 
-  effect@3.22.5:
+  effect@3.22.6:
     dependencies:
       '@standard-schema/spec': 1.1.0
       fast-check: 3.23.2
 
-  effectify@0.3.2(9501ebcc52f65deee62e2954acdc8e1d):
+  effectify@0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1):
     dependencies:
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/platform-node': 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/platform-node': 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
       '@traversable/zod': 0.0.57(fast-check@3.23.2)(zod@4.6.7)
-      effect: 3.22.5
+      effect: 3.22.6
     optionalDependencies:
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       zod: 4.6.7
     transitivePeerDependencies:
       - fast-check
@@ -5795,7 +5485,7 @@ snapshots:
 
   environment@1.1.0: {}
 
-  es-module-lexer@3.0.4: {}
+  es-module-lexer@3.0.5: {}
 
   esbuild@0.28.2:
     optionalDependencies:
@@ -6166,10 +5856,6 @@ snapshots:
       yallist: 3.1.1
 
   magic-string@0.30.21:
-    dependencies:
-      '@jridgewell/sourcemap-codec': 1.6.0
-
-  magic-string@1.4.3:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -6552,6 +6238,9 @@ snapshots:
 
   nanostores@1.5.5: {}
 
+  napi-windows-process-start-time@0.1.0:
+    optional: true
+
   neotraverse@1.0.2: {}
 
   nlcst-to-string@4.0.0:
@@ -6647,11 +6336,11 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  postcss@8.5.33:
+  postcss@8.5.34:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
 
   preact-render-to-string@6.8.0(preact@11.2.0):
     dependencies:
@@ -6840,49 +6529,27 @@ snapshots:
       retext-stringify: 4.0.0
       unified: 11.0.5
 
-  rolldown@1.2.19:
+  rolldown@1.3.4:
     dependencies:
-      '@oxc-project/types': 0.156.0
+      '@oxc-project/types': 0.160.0
       '@rolldown/pluginutils': 1.0.1
     optionalDependencies:
-      '@rolldown/binding-android-arm-eabi': 1.2.19
-      '@rolldown/binding-android-arm64': 1.2.19
-      '@rolldown/binding-darwin-arm64': 1.2.19
-      '@rolldown/binding-darwin-x64': 1.2.19
-      '@rolldown/binding-freebsd-x64': 1.2.19
-      '@rolldown/binding-linux-arm-gnueabihf': 1.2.19
-      '@rolldown/binding-linux-arm64-gnu': 1.2.19
-      '@rolldown/binding-linux-arm64-musl': 1.2.19
-      '@rolldown/binding-linux-ppc64-gnu': 1.2.19
-      '@rolldown/binding-linux-s390x-gnu': 1.2.19
-      '@rolldown/binding-linux-x64-gnu': 1.2.19
-      '@rolldown/binding-linux-x64-musl': 1.2.19
-      '@rolldown/binding-openharmony-arm64': 1.2.19
-      '@rolldown/binding-wasm32-wasi': 1.2.19
-      '@rolldown/binding-win32-arm64-msvc': 1.2.19
-      '@rolldown/binding-win32-x64-msvc': 1.2.19
-
-  rolldown@1.3.3:
-    dependencies:
-      '@oxc-project/types': 0.159.0
-      '@rolldown/pluginutils': 1.0.1
-    optionalDependencies:
-      '@rolldown/binding-android-arm-eabi': 1.3.3
-      '@rolldown/binding-android-arm64': 1.3.3
-      '@rolldown/binding-darwin-arm64': 1.3.3
-      '@rolldown/binding-darwin-x64': 1.3.3
-      '@rolldown/binding-freebsd-x64': 1.3.3
-      '@rolldown/binding-linux-arm-gnueabihf': 1.3.3
-      '@rolldown/binding-linux-arm64-gnu': 1.3.3
-      '@rolldown/binding-linux-arm64-musl': 1.3.3
-      '@rolldown/binding-linux-ppc64-gnu': 1.3.3
-      '@rolldown/binding-linux-s390x-gnu': 1.3.3
-      '@rolldown/binding-linux-x64-gnu': 1.3.3
-      '@rolldown/binding-linux-x64-musl': 1.3.3
-      '@rolldown/binding-openharmony-arm64': 1.3.3
-      '@rolldown/binding-wasm32-wasi': 1.3.3
-      '@rolldown/binding-win32-arm64-msvc': 1.3.3
-      '@rolldown/binding-win32-x64-msvc': 1.3.3
+      '@rolldown/binding-android-arm-eabi': 1.3.4
+      '@rolldown/binding-android-arm64': 1.3.4
+      '@rolldown/binding-darwin-arm64': 1.3.4
+      '@rolldown/binding-darwin-x64': 1.3.4
+      '@rolldown/binding-freebsd-x64': 1.3.4
+      '@rolldown/binding-linux-arm-gnueabihf': 1.3.4
+      '@rolldown/binding-linux-arm64-gnu': 1.3.4
+      '@rolldown/binding-linux-arm64-musl': 1.3.4
+      '@rolldown/binding-linux-ppc64-gnu': 1.3.4
+      '@rolldown/binding-linux-s390x-gnu': 1.3.4
+      '@rolldown/binding-linux-x64-gnu': 1.3.4
+      '@rolldown/binding-linux-x64-musl': 1.3.4
+      '@rolldown/binding-openharmony-arm64': 1.3.4
+      '@rolldown/binding-wasm32-wasi': 1.3.4
+      '@rolldown/binding-win32-arm64-msvc': 1.3.4
+      '@rolldown/binding-win32-x64-msvc': 1.3.4
 
   rope-sequence@1.3.4: {}
 
@@ -6943,8 +6610,6 @@ snapshots:
       statuses: 2.0.2
     transitivePeerDependencies:
       - supports-color
-
-  server-destroy@1.0.1: {}
 
   setprototypeof@1.2.0: {}
 
@@ -7020,6 +6685,8 @@ snapshots:
 
   source-map-js@1.2.2: {}
 
+  source-map-js@1.3.0: {}
+
   source-map@0.7.6: {}
 
   space-separated-tokens@2.0.2: {}
@@ -7050,35 +6717,35 @@ snapshots:
     dependencies:
       ansi-regex: 6.4.0
 
-  studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(42a3e174810e68105eaabf723d000565):
+  studiocms@0.7.0(patch_hash=e3e97955f4f9de91f9b87b42e7cd9697d6d2e9de6212d7b29ad3e9bbcabc8e84)(e93bcc2cc471fc89afdae949d0f2f65e):
     dependencies:
-      '@effect/platform': 0.97.4(effect@3.22.5)
-      '@effect/platform-node': 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(@effect/platform@0.97.4(effect@3.22.5))(effect@3.22.5))(effect@3.22.5)
+      '@effect/platform': 0.97.4(effect@3.22.6)
+      '@effect/platform-node': 0.108.4(@effect/cluster@0.60.5(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/workflow@0.19.1(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(@effect/rpc@0.76.4(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/sql@0.52.2(@effect/experimental@0.61.3(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(@effect/platform@0.97.4(effect@3.22.6))(effect@3.22.6))(effect@3.22.6)
       '@iconify-json/circle-flags': 1.2.12
       '@iconify-json/flat-color-icons': 1.2.3
       '@iconify-json/simple-icons': 1.2.99
       '@nanostores/i18n': 1.3.3(nanostores@1.5.5)
       '@nanostores/persistent': 1.3.5(nanostores@1.5.5)
       '@outerbase/sdk-transform': 1.0.8
-      '@studiocms/ui': 1.2.2(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      '@withstudiocms/api-spec': 0.4.1(a15e79abbcb9251c098e67f0cc3a06e8)
-      '@withstudiocms/auth-kit': 0.2.2(5b861769b1c0a382aa767050d35a73b7)
+      '@studiocms/ui': 1.2.2(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      '@withstudiocms/api-spec': 0.4.1(dec0e9294df94104f34a485ba0524e4d)
+      '@withstudiocms/auth-kit': 0.2.2(ff4048b7044b9b1e9f10536d3637358a)
       '@withstudiocms/cli-kit': 0.3.2
-      '@withstudiocms/component-registry': 0.2.2(89aeba7d7c0144d304a763a9b119ee15)
-      '@withstudiocms/config-utils': 0.3.1(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      '@withstudiocms/effect': 0.5.3(eeff2c6dfb3d28d19030cb839bdddd70)
-      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.5)(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
-      '@withstudiocms/kysely': 0.3.1(@libsql/client@0.18.0)(effect@3.22.5)
-      '@withstudiocms/sdk': 0.4.2(patch_hash=f04e81f855c68fe68f28fb76bca160e93cd3fd4e8363aa443047877bca272c4c)(@withstudiocms/effect@0.5.3(eeff2c6dfb3d28d19030cb839bdddd70))(@withstudiocms/kysely@0.3.1(@libsql/client@0.18.0)(effect@3.22.5))(effect@3.22.5)(effectify@0.3.2(9501ebcc52f65deee62e2954acdc8e1d))(kysely@0.29.9)(zod@4.6.7)
+      '@withstudiocms/component-registry': 0.2.2(bfaeb3aea346375fec6ae4999f6db47e)
+      '@withstudiocms/config-utils': 0.3.1(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      '@withstudiocms/effect': 0.5.3(bbe436aa0ea183fcfc51454896288b46)
+      '@withstudiocms/internal_helpers': 0.5.0(astro@7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))(effect@3.22.6)(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1))
+      '@withstudiocms/kysely': 0.3.1(@libsql/client@0.18.0)(effect@3.22.6)
+      '@withstudiocms/sdk': 0.4.2(patch_hash=f04e81f855c68fe68f28fb76bca160e93cd3fd4e8363aa443047877bca272c4c)(@withstudiocms/effect@0.5.3(bbe436aa0ea183fcfc51454896288b46))(@withstudiocms/kysely@0.3.1(@libsql/client@0.18.0)(effect@3.22.6))(effect@3.22.6)(effectify@0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1))(kysely@0.29.9)(zod@4.6.7)
       '@withstudiocms/template-lang': 0.2.1
       ace-builds: 1.44.0
-      astro: 7.4.13(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      astro: 7.4.14(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
       boxen: 9.0.0
       diff: 8.0.4
       dompurify: 3.4.17
       dotenv: 18.0.8
-      effect: 3.22.5
-      effectify: 0.3.2(9501ebcc52f65deee62e2954acdc8e1d)
+      effect: 3.22.6
+      effectify: 0.3.2(cfa34a9bd22f6a6e6d83c2ecee6f56f1)
       fuse.js: 7.5.0
       jose: 6.2.12
       magicast: 0.5.5
@@ -7120,6 +6787,8 @@ snapshots:
   tinyclip@1.0.3: {}
 
   tinyexec@1.3.1: {}
+
+  tinyexec@1.4.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -7256,7 +6925,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite-prerender-plugin@0.5.14(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)):
+  vite-prerender-plugin@0.5.14(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)):
     dependencies:
       kolorist: 1.8.0
       magic-string: 0.30.21
@@ -7264,24 +6933,25 @@ snapshots:
       simple-code-frame: 1.3.0
       source-map: 0.7.6
       stack-trace: 1.0.0
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
 
-  vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1):
+  vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.33
-      rolldown: 1.2.19
+      postcss: 8.5.34
+      rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
       '@types/node': 26.6.4
       esbuild: 0.28.2
       fsevents: 2.3.3
+      napi-windows-process-start-time: 0.1.0
       yaml: 2.9.1
 
-  vitefu@1.1.3(vite@8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)):
+  vitefu@1.1.4(vite@8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)):
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.4)(esbuild@0.28.2)(yaml@2.9.1)
 
   volar-service-css@0.0.71(@volar/language-service@2.4.28(typescript@6.0.3)):
     dependencies:
